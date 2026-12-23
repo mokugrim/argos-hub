@@ -1,0 +1,11 @@
+/* 3D mask in place of the helmet: the flat drawing only shows if the device cannot open 3D */
+.elm.tem3d{-webkit-mask:none;mask:none}.elm.tem3d>img{display:none}.elm img:not([src]){visibility:hidden}
+.cam #cvMasc{inset:auto;left:18%;top:24%;width:64%;height:92%;opacity:0;transition:opacity .7s}
+.elm.pronta #cvMasc{opacity:1}
+/* shadow behind the face: separates the mask from the fan */
+.elm.tem3d::before{content:"";position:absolute;left:31%;top:36%;width:38%;height:66%;background:radial-gradient(closest-side,rgba(0,0,0,.62),rgba(0,0,0,.34) 55%,transparent)}
+.ed-so-pc{display:contents}.ed-so-cel{display:none}
+@media(max-width:759px){.ed-so-pc{display:none}.ed-so-cel{display:contents}}
+@media(prefers-reduced-motion:reduce){.cam #cvMasc{transition:none}}
+/* while adjusting the mask, the panel sits above the tasks and the scene stays in place */
+@media(min-width:1540px){.ed-on.ed-3d .app,.ed-on.ed-3d.ed-dir .app{margin:0}}

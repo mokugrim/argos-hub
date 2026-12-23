@@ -1,0 +1,18 @@
+[
+  { "path": "meta/prefs", "data": { "name": "", "favCats": [], "hiddenCats": [], "menuHidden": [] } },
+  {
+    "path": "todos/welcome-task",
+    "data": {
+      "id": "welcome-task", "text": "Take a look around Argos", "done": false, "due": "", "notes": "",
+      "subtasks": [], "itemIds": [], "noteIds": ["welcome"], "createdAt": "NOW", "origin": "manual"
+    }
+  },
+  {
+    "path": "notes/welcome",
+    "data": {
+      "id": "welcome", "title": "Welcome to Argos", "category": "Argos", "tags": ["start here"],
+      "md": "Links, tasks and notes live here, and they can point at each other. This task is real: tick it here and it is ticked everywhere.\n\n[[task:welcome-task]]\n\n## A few things to try\n\n- [ ] Save your first link in the Library\n- [ ] Open the palette in the top right corner and pick a theme\n- [ ] Write something in Late Night Thoughts\n- [ ] Add #new to the address and see the page your AI agents can fill in",
+      "itemIds": [], "createdAt": "NOW", "updatedAt": "NOW"
+    }
+  }
+]
